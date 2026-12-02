@@ -1,0 +1,16 @@
+node_modules/
+dist/
+src-tauri/target/
+sync-server/node_modules/
+.env
+.env.local
+*.log
+*.tmp
+*.mp4
+*.webm
+*.gif
+*.mkv
+*.mov
+*.avi
+.DS_Store
+Thumbs.db

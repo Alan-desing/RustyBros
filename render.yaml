@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: rustybros-sync
+    runtime: node
+    plan: free
+    buildCommand: pnpm install
+    startCommand: pnpm --dir sync-server start
+    envVars:
+      - key: NODE_ENV
+        value: production
